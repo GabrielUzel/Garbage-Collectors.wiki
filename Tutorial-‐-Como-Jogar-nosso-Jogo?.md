@@ -6,7 +6,7 @@ Para isso, segue as instruções abaixo:
 ![image](https://github.com/user-attachments/assets/cba0a6dc-10b5-423f-a5c2-cb227b42702a)
 
 
-### 2. Clique na primeira opção abaixo de Assets: 'GarbageCollectorsSetup.exe'. E assim, após o download você terá baixado um executável do nosso jogo
+### 2. Clique na primeira opção abaixo de Assets: 'GarbageCollectorsSetup.exe'. E assim, após o download você terá baixado um executável do nosso jogo:
 ![image](https://github.com/user-attachments/assets/6c0c98a8-3adc-4f8d-a266-ffec926c86ad)
 
 
